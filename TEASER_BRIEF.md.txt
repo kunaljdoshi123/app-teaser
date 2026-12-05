@@ -1,0 +1,50 @@
+Product Teaser Video Brief: AI Value Realization Advisor
+1. Core Problem Solved
+Enterprises pour millions into AI initiatives without a disciplined framework to verify ongoing ROI, measure post-launch KPI delivery against baseline promises, and make auditable governance decisions to scale, remediate, or retire models.
+2. Top 4 Standout Features (With Exact UI Labels)
+Dual-Track Assessment Engine
+Exact UI Labels: Assessment Mode Selection, Quick Mode (5 min, 4 stages), Detailed Mode (Full enterprise audit, 7 stages).
+Director Note: Showcase the instant branching modal allowing teams to pick between rapid screening for pipeline triage or an exhaustive 7-stage stage-gate audit.
+Sequential 7-Stage Realization Pipeline
+Exact UI Labels: Assessment Journey with step nodes:
+01 Use Case Profile
+02 Targeted Value & Baseline
+03 Financial & TCO Model
+04 Evidence & Auditability
+05 AI Safety, Ethics & Risk
+06 Realization Cadence & KPI Monitoring
+07 Executive Report & Recommendation
+Director Note: Highlight the horizontal stepper showing real-time stage completion with emerald checkmarks and pulsing active nodes.
+Automated Governance Decision Engine
+Exact UI Labels: Executive Decision Engine, Management Decision Recommendation with six deterministic outcome badges: Scale, Sustain, Optimize, Redesign, Remediate, Retire.
+Director Note: Emphasize the automated rule logic where financial realization (BCR & Payback) is calculated, but AI Safety breaches immediately trigger an override into Remediate.
+Multi-Solution Portfolio Dashboard & 1-Click Board PDF
+Exact UI Labels: Executive Dashboard, Portfolio Decision Mix, Financial Analysis: 3-Year Value vs. TCO, Export PDF Report, Print / PDF.
+Director Note: Capture the interactive portfolio donut chart and grouped cost vs. benefit bars, culminating in an instant client-side generation of a crisp, multi-page boardroom PDF report.
+3. The 15-Second "Aha Moment" Flow (Shot-by-Shot)
+Timestamp	Shot / Framing	On-Screen Action & Visual Cue
+0:00 – 0:04	Wide angle, high-level screen capture	Start on the Executive Dashboard. The camera glides over the Portfolio Decision Mix donut chart and total metrics (Portfolio Value: $6.80M, Weighted BCR: 1.90x).
+0:04 – 0:08	Tight punch-in on data inputs	Cut to an active assessment under Realization Cadence & KPI Monitoring. The user adjusts a KPI slider from Unproven to Verified — the evidence badge immediately snaps to Grade A with 80.1% Realized.
+0:08 – 0:12	Fast transition to Stage 7	User clicks Next: Executive Report. The screen seamlessly lands on Executive Report & Recommendation where financial tiles instantly calculate 1.95x BCR, $1.77M Net Value, and the bold green Scale decision badge illuminates.
+0:12 – 0:15	Hero click & outcome	Cursor hits Export PDF Report / Print / PDF. The button turns green (PDF Exported) as a multi-page executive report generates instantly. Fade to logo.
+4. Visual Identity, Theme & Typography Spec
+Visual Theme
+Theme Mode: Clean Light Theme (Boardroom executive aesthetic).
+Canvas Philosophy: Crisp Whisper Canvas (#F6F7F9) and pure white cards (#FFFFFF) framed with hairline borders (#E4E7EC), anchored by high-contrast Obsidian cards (#16181D / #1A1C21) and Royal Cobalt interactive accents (#1B52AA).
+Exact Font Names (CSS Stack)
+Headings & Display (--font-display): 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif (Weights: 600, 700, 800)
+Body Copy (--font-body): 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif (Weights: 400, 500, 600)
+Financials, Metrics & Tabular Numbers (--font-mono / .font-mono-num): 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace (Weights: 400, 500, 600)
+Exact Brand Color Hex Codes
+Obsidian Ink (Brand Core & Primary Buttons): #16181D
+Obsidian Hero Card Background: #1A1C21
+Royal Cobalt (Interactive Primary, Links & Active Tabs): #1B52AA
+Royal Cobalt Dark (Button Hover State): #143F85
+Cobalt / Ice Blue Soft Tints (Active Tab & Pill Fills): #DCE7FB / #EBF2FE
+Sovereign Gold (Accent Lines, Progress Tracking & Step Highlights): #E9A815
+Gold Editorial Text (High-Contrast Amber): #9A6B06
+Whisper Canvas Surface (App Background): #F6F7F9
+Hairline Structural Border: #E4E7EC
+Emerald Green (Realized / Compliant / Scale): #157F52
+Crimson Red (Remediate / Retire / Risk Breach): #B42318
+Soft Slate Blue (Cost Bar in Financial Charts): #93B4E8
